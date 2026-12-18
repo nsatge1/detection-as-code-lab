@@ -185,7 +185,7 @@ scripts/
   generate_events.py       builds the simulated attack day
   hunt.py                  runs all rules over a log file and prints a timeline
 docs/                      generated coverage report and Navigator layer
-.github/workflows/ci.yml   GitHub Actions pipeline (a GitLab CI version is in .gitlab-ci.yml)
+.github/workflows/ci.yml   GitHub Actions pipeline
 ```
 
 ## Design choices
